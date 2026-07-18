@@ -1,0 +1,112 @@
+﻿.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+}
+
+.hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 10, 10, 0.75) 0%,
+    rgba(10, 10, 10, 0.55) 50%,
+    rgba(10, 10, 10, 0.92) 100%
+  );
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding-block: 6rem 4rem;
+}
+
+.hero__logo {
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.logo--hero .logo__icon {
+  width: 72px;
+  height: 72px;
+}
+
+.logo--hero .logo__brand {
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+.logo--hero .logo__city {
+  font-size: clamp(0.85rem, 2vw, 1rem);
+}
+
+.hero__tagline {
+  font-size: clamp(1.1rem, 3vw, 1.5rem);
+  font-weight: 300;
+  color: var(--color-silver);
+  letter-spacing: 0.06em;
+  margin-bottom: 2.5rem;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.hero__tagline::before,
+.hero__tagline::after {
+  content: '—';
+  color: var(--color-gold);
+  margin-inline: 0.5rem;
+  opacity: 0.6;
+}
+
+.hero__cta {
+  font-size: 1rem;
+  padding: 1rem 2.5rem;
+}
+
+.hero__scroll {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.hero__scroll span {
+  display: block;
+  width: 1px;
+  height: 48px;
+  background: linear-gradient(to bottom, var(--color-gold), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+
+@keyframes scrollPulse {
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scaleY(0.6);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero__tagline::before,
+  .hero__tagline::after {
+    display: none;
+  }
+}

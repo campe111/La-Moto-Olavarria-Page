@@ -1,0 +1,39 @@
+﻿.services__grid {
+  margin-top: 1rem;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.service-card__icon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.service-card__title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--color-gold);
+}
+
+.service-card__desc {
+  font-size: 0.9rem;
+  color: var(--color-silver-muted);
+  flex: 1;
+  line-height: 1.65;
+}
+
+.service-card__price {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-silver);
+  border-top: 1px solid rgba(192, 192, 192, 0.15);
+  padding-top: 1rem;
+}
